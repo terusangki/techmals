@@ -1,16 +1,17 @@
 # techmals
 Organic Animal AI Matching System - Face Crop + Pattern + Multimodal + Public API
+
 # Techmals — 유기동물 AI 매칭 시스템
 
 > 실종 동물 사진과 보호소 동물 사진을 AI로 대조해 같은 개체인지 판별하는 시스템.  
-> 저학년 때 기획한 프로젝트를 고학년이 된 현재 직접 구현한 포트폴리오입니다.
+> 2022년에 기획한 프로젝트를 2024년부터 현재까지 직접 구현해보고 있는 프로젝트입니다.
 
 ---
 
 ## 프로젝트 개요
 
 기존 실종 동물 찾기 서비스는 안면 사진만을 비교합니다.  
-Techmals는 얼굴 + 신체 무늬 패턴 + 울음소리를 동시에 활용해 개체를 식별하며,  
+Techmals는 **얼굴 + 신체 무늬 패턴 + 울음소리**를 동시에 활용해 개체를 식별하며,  
 전국 보호소 공공 API와 연동해 실시간으로 유사 동물 TOP 5를 검색합니다.
 
 ---
@@ -69,7 +70,7 @@ pip install torch torchvision timm gradio ultralytics librosa faiss-cpu
 
 ### 2. API 키 설정
 
-[data.go.kr](https://www.data.go.kr)에서 국가동물보호정보시스템 구조동물 조회 서비스 신청 후  
+[data.go.kr](https://www.data.go.kr)에서 **국가동물보호정보시스템 구조동물 조회 서비스** 신청 후  
 발급받은 키를 아래와 같이 설정합니다.
 
 ```python
@@ -78,7 +79,7 @@ API_KEY = "YOUR_API_KEY_HERE"
 
 ### 3. 노트북 실행
 
-Google Colab에서 `techmals.ipynb`를 순서대로 실행합니다.
+Google Colab에서 `techmals_clean.ipynb`를 순서대로 실행합니다.
 
 ```
 셀 1~4   : 환경 설정 및 데이터셋 준비
@@ -119,7 +120,7 @@ Google Colab에서 `techmals.ipynb`를 순서대로 실행합니다.
 
 ## 데이터셋
 
-- Oxford-IIIT Pet Dataset
+- **Oxford-IIIT Pet Dataset**
   - 출처: https://www.robots.ox.ac.uk/~vgg/data/pets/
   - 구성: 개 + 고양이 37개 품종, 약 7,300장
   - 학습 방식: Triplet (anchor / positive / negative)
