@@ -1,7 +1,7 @@
 # techmals
 Organic Animal AI Matching System - Face Crop + Pattern + Multimodal + Public API
 
-# Techmals — 유기동물 AI 매칭 시스템
+# 유기동물 AI 매칭 시스템
 
 > 실종 동물 사진과 보호소 동물 사진을 AI로 대조해 같은 개체인지 판별하는 시스템.  
 > 2022년에 기획한 프로젝트를 2024년부터 현재까지 직접 구현해보고 있는 프로젝트입니다.
